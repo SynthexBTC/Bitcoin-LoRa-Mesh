@@ -1,10 +1,12 @@
-# PCB Layout
+# Solar Battery WatchDog - PCB Layout
 
 <img src="../images/Zeus Solar Battery WatchDog - Layout.png" width="460">  
+
+# Solar Battery Charger WatchDog - PCB Layout
   
 <img src="../images/Zeus Solar Battery Charger WatchDog - Layout.png" width="600">  
 
-# Component List
+## Component List
 
 | ID | Value | Format |
 |----|-------|--------|
