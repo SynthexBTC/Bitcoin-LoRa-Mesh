@@ -1,6 +1,8 @@
 # PCB Layout
 
-<img src="../images/Zeus Solar Battery Charger WatchDog - Layout.png" width="600">
+<img src="../images/Zeus Solar Battery WatchDog - Layout.png" width="460">  
+  
+<img src="../images/Zeus Solar Battery Charger WatchDog - Layout.png" width="600">  
 
 # Component List
 
